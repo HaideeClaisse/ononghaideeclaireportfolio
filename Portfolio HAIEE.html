@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>H.C. Onong | Portfolio</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0f172a', /* slate-900 */
+                        accent: '#2563eb',  /* blue-600 */
+                        accentHover: '#1d4ed8'
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        @media (min-width: 768px) {
+            .project-grid-fallback {
+                display: grid !important;
+                grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+                gap: 2rem !important;
+            }
+        }
+        .card-container {
+            position: relative;
+            overflow: hidden;
+            border-radius: 0.75rem;
+            background-color: #f8fafc;
+            transition: all 0.3s ease;
+        }
+        .card-container:hover {
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+        }
+        .zoom-img {
+            transition: transform 0.3s ease;
+            width: 100%;
+            height: 100%;
+            object-cover: cover;
+        }
+        .card-container:hover .zoom-img {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+
+    <nav class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-100 shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <a href="#" class="text-xl font-bold text-primary tracking-tight">H.C. Onong</a>
+            
+            <div class="hidden md:flex space-x-8 font-medium text-sm text-slate-600">
+                <a href="#projects" class="hover:text-accent transition-colors">Projects</a>
+                <a href="#competitions" class="hover:text-accent transition-colors">Certificates</a>
+                <a href="#achievements" class="hover:text-accent transition-colors">Achievements</a>
+                <a href="#contact" class="hover:text-accent transition-colors">Contact</a>
+            </div>
+
+            <div class="hidden md:block">
+                <a href="#contact" class="bg-accent hover:bg-accentHover text-white px-4 py-2 rounded-lg text-sm font-semibold transition-all shadow-sm">Let's Connect</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24 flex flex-col-reverse md:flex-row items-center gap-12">
+        <div class="flex-1 space-y-6 text-center md:text-left">
+            <div class="inline-flex items-center gap-2 bg-blue-50 text-accent font-semibold px-3 py-1 rounded-full text-xs uppercase tracking-wider">
+                Available for Opportunities
+            </div>
+            <h1 class="text-4xl md:text-5xl font-extrabold text-primary tracking-tight leading-tight">
+                Hi, I'm <span class="text-accent">Haidee Claire</span>
+            </h1>
+            <p class="text-lg text-slate-600 max-w-xl leading-relaxed">
+                IS student passionate about building impactful systems. This portfolio showcases the programs I've developed, trainings attended, competitions joined, and milestones achieved throughout my career.
+            </p>
+            <div class="flex flex-wrap gap-4 justify-center md:justify-start">
+                <a href="#projects" class="bg-primary hover:bg-slate-800 text-white px-6 py-3 rounded-lg font-medium transition-all shadow-md">View Work</a>
+                <a href="#contact" class="bg-white border border-slate-200 hover:border-slate-300 text-slate-700 px-6 py-3 rounded-lg font-medium transition-all shadow-sm">Contact Me</a>
+            </div>
+        </div>
+        
+        <div class="w-64 h-64 md:w-80 md:h-80 relative flex-shrink-0">
+            <div class="absolute inset-0 bg-blue-100 rounded-2xl transform rotate-3"></div>
+            <img src="703645584_3836824769957949_7052176479436422445_n.JPG" 
+                 alt="Haidee Claire" 
+                 class="absolute inset-0 w-full h-full object-cover rounded-2xl shadow-xl border border-white transform -rotate-3 hover:rotate-0 transition-transform duration-300">
+        </div>
+    </section>
+
+    <section id="projects" class="bg-white border-y border-slate-100 py-20">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16 space-y-2">
+                <h2 class="text-xs uppercase font-bold tracking-widest text-accent">Programs & Systems Developed</h2>
+                <p class="text-3xl font-bold text-primary">Things I've Built</p>
+            </div>
+
+            <div class="max-w-4xl mx-auto bg-slate-50 rounded-xl overflow-hidden border border-slate-200/60 shadow-sm flex flex-col">
+                
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 p-2 bg-slate-200">
+                    <div class="h-48 overflow-hidden rounded-lg relative group bg-slate-300">
+                        <img src="hanap.png" alt="System Screenshot 1" class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-300">
+                    </div>
+                    <div class="h-48 overflow-hidden rounded-lg relative group bg-slate-300">
+                        <img src="hanap2.jpg" alt="System Screenshot 2" class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-300">
+                    </div>
+                    <div class="h-48 overflow-hidden rounded-lg relative group bg-slate-300">
+                        <img src="hanap3.jpg" alt="System Screenshot 3" class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-300">
+                    </div>
+                </div>
+
+                <div class="p-8 space-y-4">
+                    <div class="space-y-2">
+                        <h3 class="text-2xl font-bold text-primary">Student Information & Resort Management System</h3>
+                        <p class="text-base text-slate-600 leading-relaxed">
+                            A comprehensive system for managing resorts, bookings, and lost and found tracking. Handles 500+ active guest records and trends. Streamlines booking verification, resort room availability status tracking, and automated digital payment receipts for guests while providing local administrators analytical insights.
+                        </p>
+                    </div>
+                    
+                    <div class="flex flex-wrap gap-2 pt-2">
+                        <span class="bg-blue-50 text-blue-600 text-xs font-semibold px-3 py-1 rounded-md">PHP</span>
+                        <span class="bg-blue-50 text-blue-600 text-xs font-semibold px-3 py-1 rounded-md">MySQL</span>
+                        <span class="bg-blue-50 text-blue-600 text-xs font-semibold px-3 py-1 rounded-md">Laravel</span>
+                        <span class="bg-blue-50 text-blue-600 text-xs font-semibold px-3 py-1 rounded-md">Tailwind CSS</span>
+                        <span class="bg-blue-50 text-blue-600 text-xs font-semibold px-3 py-1 rounded-md">JavaScript</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="competitions" class="bg-white border-y border-slate-100 py-20">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16 space-y-2">
+                <h2 class="text-xs uppercase font-bold tracking-widest text-accent">Certificates & Participations</h2>
+                <p class="text-3xl font-bold text-primary">Competed and Recognized</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-slate-50 border border-slate-200/60 rounded-xl p-6 flex flex-col justify-between space-y-6">
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between">
+                            <span class="bg-blue-100 text-blue-800 text-xs font-bold px-3 py-1 rounded-full flex items-center gap-1.5">
+                                <i class="fa-solid fa-trophy"></i> Bugsai
+                            </span>
+                            <span class="text-sm font-semibold text-slate-400">2025</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-primary">Certificate of Participation</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">BUGSAI TBI’s LAWIG Cohort 1 Learning Lab: Lean Canvas Development</p>
+                    </div>
+                    <img src="Screenshot 2026-06-07 230639.png" alt="Medal placeholder" class="w-full h-32 object-cover rounded-lg shadow-inner filter grayscale contrast-125 opacity-90">
+                </div>
+
+                <div class="bg-slate-50 border border-slate-200/60 rounded-xl p-6 flex flex-col justify-between space-y-6">
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between">
+                            <span class="bg-slate-200 text-slate-800 text-xs font-bold px-3 py-1 rounded-full flex items-center gap-1.5">
+                                <i class="fa-solid fa-medal"></i> Bugsai
+                            </span>
+                            <span class="text-sm font-semibold text-slate-400">2025</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-primary">Certificate of Participation</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">BUGSAI TBI’s LAWIG Cohort 1 Learning Lab: Customer Validation</p>
+                    </div>
+                    <img src="Screenshot 2026-06-07 231520.png" alt="Hackathon placeholder" class="w-full h-32 object-cover rounded-lg shadow-inner filter grayscale contrast-125 opacity-90">
+                </div>
+
+                <div class="bg-slate-50 border border-slate-200/60 rounded-xl p-6 flex flex-col justify-between space-y-6">
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between">
+                            <span class="bg-amber-100 text-amber-800 text-xs font-bold px-3 py-1 rounded-full flex items-center gap-1.5">
+                                <i class="fa-solid fa-award"></i> CISCO
+                            </span>
+                            <span class="text-sm font-semibold text-slate-400">2025</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-primary">Python Essentials 1</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">Offered by Networking Academy through the Cisco Networking Academy program.</p>
+                    </div>
+                    <img src="Screenshot 2026-06-07 232052.png" alt="Design presentation placeholder" class="w-full h-32 object-cover rounded-lg shadow-inner filter grayscale contrast-125 opacity-90">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="achievements" class="py-20 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-16 space-y-2">
+            <h2 class="text-xs uppercase font-bold tracking-widest text-accent">Other Achievements</h2>
+            <p class="text-3xl font-bold text-primary">Milestones Worth Noting</p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="bg-white p-6 rounded-xl border border-slate-100 shadow-sm space-y-3">
+                <div class="text-accent text-xl font-bold"><i class="fa-solid fa-graduation-cap"></i></div>
+                <h3 class="font-bold text-slate-900 text-base leading-snug">Development of HANAPBOK System</h3>
+                <p class="text-xs text-slate-600 leading-relaxed">Successfully developed a web-based resort management system that streamlines booking, payment verification, and tourism monitoring processes.</p>
+            </div>
+
+            <div class="bg-white p-6 rounded-xl border border-slate-100 shadow-sm space-y-3">
+                <div class="text-accent text-xl font-bold"><i class="fa-solid fa-users-gear"></i></div>
+                <h3 class="font-bold text-slate-900 text-base leading-snug">Completion of On-the-Job Training (OJT)</h3>
+                <p class="text-xs text-slate-600 leading-relaxed">Completed the required internship program and gained practical experience in ERP system operations, project timeline management, and workplace documentation.</p>
+            </div>
+
+            <div class="bg-white p-6 rounded-xl border border-slate-100 shadow-sm space-y-3">
+                <div class="text-accent text-xl font-bold"><i class="fa-solid fa-book-bookmark"></i></div>
+                <h3 class="font-bold text-slate-900 text-base leading-snug">Application of Information Systems Skills</h3>
+                <p class="text-xs text-slate-600 leading-relaxed">Applied knowledge in systems analysis, database management, and web development to create effective and user-centered technology solutions.</p>
+            </div>
+
+            <div class="bg-white p-6 rounded-xl border border-slate-100 shadow-sm space-y-3">
+                <div class="text-accent text-xl font-bold"><i class="fa-solid fa-hands-holding-heart"></i></div>
+                <h3 class="font-bold text-slate-900 text-base leading-snug">Academic Project Excellence</h3>
+                <p class="text-xs text-slate-600 leading-relaxed">Successfully prepared and completed project documentation, reports, and technical requirements in support of academic and professional development.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="bg-primary text-white pt-16 pb-8 border-t border-slate-800">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-8 pb-12 border-b border-slate-800">
+                <div class="text-center md:text-left space-y-2">
+                    <h2 class="text-2xl font-bold tracking-tight">Let's build something impactful together</h2>
+                    <p class="text-slate-400 text-sm">Feel free to reach out on any of my professional channels.</p>
+                </div>
+                
+                <div class="flex gap-4">
+                    <a href="onong.haideeclaire@dnsc.edu.ph" class="w-12 h-12 rounded-lg bg-slate-800 hover:bg-accent text-xl flex items-center justify-center transition-all shadow-sm" title="Email Me">
+                        <i class="fa-solid fa-envelope"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/haidee-claire-onong-352472313/" target="_blank" class="w-12 h-12 rounded-lg bg-slate-800 hover:bg-accent text-xl flex items-center justify-center transition-all shadow-sm" title="LinkedIn Profile">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+                    <a href="https://github.com" target="_blank" class="w-12 h-12 rounded-lg bg-slate-800 hover:bg-accent text-xl flex items-center justify-center transition-all shadow-sm" title="GitHub Repository">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+                <p>&copy; 2026 Haidee Claire Onong. All rights reserved.</p>
+                <div class="flex space-x-6">
+                    <a href="#" class="hover:text-slate-400 transition-colors">Privacy Policy</a>
+                    <a href="#" class="hover:text-slate-400 transition-colors">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
